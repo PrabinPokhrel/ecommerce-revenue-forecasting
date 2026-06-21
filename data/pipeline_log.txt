@@ -1,0 +1,71 @@
+2026-06-21 18:57:26,180  INFO  =======================================================
+2026-06-21 18:57:26,181  INFO  PIPELINE START
+2026-06-21 18:57:26,181  INFO  =======================================================
+2026-06-21 18:57:26,193  INFO  Data loaded: 604 days (2009-12-01 to 2011-12-09)
+2026-06-21 18:57:26,193  INFO  Fitting Prophet model...
+2026-06-21 18:57:26,755  INFO  Chain [1] start processing
+2026-06-21 18:57:26,872  INFO  Chain [1] done processing
+2026-06-21 18:57:27,130  INFO  Running anomaly detection...
+2026-06-21 18:57:27,421  INFO  Pipeline summary:
+2026-06-21 18:57:27,422  INFO    run_timestamp                  2026-06-21 18:57:27
+2026-06-21 18:57:27,423  INFO    total_days                     604
+2026-06-21 18:57:27,423  INFO    date_from                      2009-12-01
+2026-06-21 18:57:27,423  INFO    date_to                        2011-12-09
+2026-06-21 18:57:27,424  INFO    avg_daily_revenue              29376.54
+2026-06-21 18:57:27,425  INFO    max_daily_revenue              184367.28
+2026-06-21 18:57:27,426  INFO    forecast_days_ahead            30
+2026-06-21 18:57:27,426  INFO    forecast_next_7_avg            42355.3
+2026-06-21 18:57:27,426  INFO    anomalies_total                31
+2026-06-21 18:57:27,426  INFO    anomalies_spikes               20
+2026-06-21 18:57:27,427  INFO    anomalies_dips                 11
+2026-06-21 18:57:27,427  INFO  =======================================================
+2026-06-21 18:57:27,427  INFO  PIPELINE COMPLETE
+2026-06-21 18:57:27,427  INFO  =======================================================
+2026-06-21 19:01:25,981  INFO  =======================================================
+2026-06-21 19:01:25,981  INFO  PIPELINE START
+2026-06-21 19:01:25,981  INFO  =======================================================
+2026-06-21 19:01:25,992  INFO  Data loaded: 604 days (2009-12-01 to 2011-12-09)
+2026-06-21 19:01:25,992  INFO  Fitting Prophet model...
+2026-06-21 19:01:26,487  INFO  Chain [1] start processing
+2026-06-21 19:01:26,599  INFO  Chain [1] done processing
+2026-06-21 19:01:26,778  INFO  Running anomaly detection...
+2026-06-21 19:01:27,065  INFO  Pipeline summary:
+2026-06-21 19:01:27,065  INFO    run_timestamp                  2026-06-21 19:01:27
+2026-06-21 19:01:27,066  INFO    total_days                     604
+2026-06-21 19:01:27,066  INFO    date_from                      2009-12-01
+2026-06-21 19:01:27,066  INFO    date_to                        2011-12-09
+2026-06-21 19:01:27,067  INFO    avg_daily_revenue              29376.54
+2026-06-21 19:01:27,067  INFO    max_daily_revenue              184367.28
+2026-06-21 19:01:27,067  INFO    forecast_days_ahead            30
+2026-06-21 19:01:27,068  INFO    forecast_next_7_avg            42355.3
+2026-06-21 19:01:27,068  INFO    anomalies_total                31
+2026-06-21 19:01:27,068  INFO    anomalies_spikes               20
+2026-06-21 19:01:27,068  INFO    anomalies_dips                 11
+2026-06-21 19:01:27,068  INFO  =======================================================
+2026-06-21 19:01:27,069  INFO  PIPELINE COMPLETE
+2026-06-21 19:01:27,069  INFO  =======================================================
+2026-06-21 19:03:47,939  INFO  =======================================================
+2026-06-21 19:03:47,939  INFO  PIPELINE START
+2026-06-21 19:03:47,939  INFO  =======================================================
+2026-06-21 19:03:47,946  INFO  Data loaded: 604 days (2009-12-01 to 2011-12-09)
+2026-06-21 19:03:47,946  INFO  Fitting Prophet model...
+2026-06-21 19:03:48,380  INFO  Chain [1] start processing
+2026-06-21 19:03:48,473  INFO  Chain [1] done processing
+2026-06-21 19:03:48,624  INFO  Forecast saved: 634 rows -> c:\Users\WELCOME\Desktop\DataAnalysis_Projects\ecommerce-revenue-forecasting\data\prophet_forecast.csv
+2026-06-21 19:03:48,625  INFO  Running anomaly detection...
+2026-06-21 19:03:48,900  INFO  Anomalies detected: 31 flagged days -> c:\Users\WELCOME\Desktop\DataAnalysis_Projects\ecommerce-revenue-forecasting\data\anomaly_log.csv
+2026-06-21 19:03:48,905  INFO  Pipeline summary:
+2026-06-21 19:03:48,906  INFO    run_timestamp                  2026-06-21 19:03:48
+2026-06-21 19:03:48,906  INFO    total_days                     604
+2026-06-21 19:03:48,906  INFO    date_from                      2009-12-01
+2026-06-21 19:03:48,907  INFO    date_to                        2011-12-09
+2026-06-21 19:03:48,907  INFO    avg_daily_revenue              29376.54
+2026-06-21 19:03:48,907  INFO    max_daily_revenue              184367.28
+2026-06-21 19:03:48,908  INFO    forecast_days_ahead            30
+2026-06-21 19:03:48,908  INFO    forecast_next_7_avg            42355.3
+2026-06-21 19:03:48,908  INFO    anomalies_total                31
+2026-06-21 19:03:48,909  INFO    anomalies_spikes               20
+2026-06-21 19:03:48,909  INFO    anomalies_dips                 11
+2026-06-21 19:03:48,909  INFO  =======================================================
+2026-06-21 19:03:48,909  INFO  PIPELINE COMPLETE
+2026-06-21 19:03:48,909  INFO  =======================================================

@@ -1,0 +1,12 @@
+Metric,Value
+run_timestamp,2026-06-21 19:03:48
+total_days,604
+date_from,2009-12-01
+date_to,2011-12-09
+avg_daily_revenue,29376.54
+max_daily_revenue,184367.28
+forecast_days_ahead,30
+forecast_next_7_avg,42355.3
+anomalies_total,31
+anomalies_spikes,20
+anomalies_dips,11

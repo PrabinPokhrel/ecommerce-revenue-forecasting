@@ -1,0 +1,18 @@
+# Data files too large for GitHub
+data/online_retail_II.xlsx
+data/cleaned_transactions.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Power BI temp files
+*.pbix.lock
