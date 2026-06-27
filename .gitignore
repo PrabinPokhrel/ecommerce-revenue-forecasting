@@ -15,4 +15,4 @@ __pycache__/
 .vscode/
 
 # Power BI temp files
-*.pbix.lock
+*.pbix.lock.github/ 
